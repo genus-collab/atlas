@@ -4,7 +4,7 @@ title: <one line>
 strand: <foundations|solutions|structures|enhancements>
 statement: |
   <LaTeX statement>
-status: conjectural   # conjectural | numerically supported | AI-proposed, unchecked | proved (human-checked) | formally verified
+status: conjectural   # conjectural | numerically supported | AI-verified, awaiting human check | proved (human-checked) | formally verified
 evidence: |
   <what supports it>
 conventions: |
